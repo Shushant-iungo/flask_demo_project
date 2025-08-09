@@ -1,0 +1,109 @@
+<!-- Jinja  -->
+
+
+<!-- Below code will going to extend the properties of the Head_Footer.html file -->
+{% extends "Header_Footer.html" %}
+{% block body %}
+
+
+
+
+
+
+<h3 class="border-l flex items-center justify-center border-b-cyan-300 border-r-2">Employee Registration Form</h3>
+<div class="h-screen flex items-center justify-center bg-gray-100">
+    <form class="bg-white shadow-md rounded px-8 pt-6 pb-8 mb-4" action="/store_employee_record" method="post">
+        <div class="mb-4">
+            <label class="block text-gray-700 text-sm font-bold mb-2" for="username">
+                Name
+            </label>
+            <input name="name"
+                class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                id="username" type="text" placeholder="Name">
+        </div>
+
+
+        <div class="mb-6">
+            <label class="block text-gray-700 text-sm font-bold mb-2" for="password">
+                Email
+            </label>
+            <input name="email"
+                class="shadow appearance-none border border-red-500 rounded w-full py-2 px-3 text-gray-700 mb-3 leading-tight focus:outline-none focus:shadow-outline"
+                id="email" type="email" placeholder="Email">
+        </div>
+
+
+        <div class="mb-6">
+            <label class="block text-gray-700 text-sm font-bold mb-2" for="password">
+                Phone Number
+            </label>
+            <input name="phoneNo"
+                class="shadow appearance-none border border-red-500 rounded w-full py-2 px-3 text-gray-700 mb-3 leading-tight focus:outline-none focus:shadow-outline"
+                id="phoneNo" type="text" placeholder="Phone number">
+        </div>
+
+
+        <div class="mb-4">
+            <label class="block text-gray-700 text-sm font-bold mb-2" for="username">
+                Department
+            </label>
+            <input name="department"
+                class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                id="department" type="text" placeholder="Department">
+        </div>
+
+
+        <button
+            class="bg-transparent hover:bg-blue-500 text-blue-700 font-semibold hover:text-blue-500 py-2 px-4 border border-blue-500 hover:border-transparent rounded">
+            Submit
+        </button>
+    </form>
+</div>
+
+
+<!-- <form action="/store_employee_record" method="post">
+    <div class="mb-3">
+        <label for="formGroupExampleInput" class="form-label">Id</label>
+        <input type="text" name="id" class="form-control" id="formGroupExampleInput" placeholder="Enter your ID">
+    </div>
+
+
+    <div class="mb-3">
+        <label for="formGroupExampleInput" class="form-label">Name</label>
+        <input type="text" name="name" class="form-control" id="formGroupExampleInput" placeholder="Enter your name">
+    </div>
+
+
+    <div class="mb-3">
+        <label for="formGroupExampleInput2" class="form-label">Email</label>
+        <input type="text" name="email" class="form-control" id="formGroupExampleInput2" placeholder="Enter your email">
+    </div>
+
+
+    <div class="mb-3">
+        <label for="formGroupExampleInput" class="form-label">Phone Number</label>
+        <input type="text" name="phoneNo" class="form-control" id="formGroupExampleInput"
+            placeholder="Employee phone number">
+    </div>
+
+
+    <div class="mb-3">
+        <label for="formGroupExampleInput2" class="form-label">Department</label>
+        <input type="text" name="department" class="form-control" id="formGroupExampleInput2" placeholder="Department">
+    </div>
+
+
+    <button type="submit">Submit</button>
+
+
+</form> -->
+
+
+
+
+
+
+
+
+{% endblock %}
+
